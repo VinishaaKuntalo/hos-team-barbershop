@@ -25,7 +25,7 @@ export function Hero() {
         </h1>
         <p className="mt-6 max-w-xl text-base leading-relaxed text-cream md:text-lg">
           Haircuts, fades, beard trims and hot towel shaves — no appointment needed.
-          Rated {business.googleRating}★ from {business.googleReviewCount} Google reviews.
+          Trusted by {business.googleReviewCount}+ Google reviews, rated {business.googleRating}★.
         </p>
         <div className="mt-10 flex flex-wrap gap-4">
           <ButtonLink href={business.phoneHref} variant="primary">

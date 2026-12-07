@@ -8,7 +8,7 @@ export function Reviews() {
       <Container>
         <SectionHeading
           eyebrow="On Google"
-          title={`${business.googleRating}★ from ${business.googleReviewCount} reviews`}
+          title={`${business.googleReviewCount} Google reviews · ${business.googleRating}★`}
           light
         />
         <p className="mt-6 max-w-2xl text-sm text-cream/70">
