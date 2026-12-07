@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vinishaakuntalo.github.io/hos-team-barbershop/sitemap.xml

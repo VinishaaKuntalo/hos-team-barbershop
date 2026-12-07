@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1b1b1d;
+  --color-charcoal: #2a2a2c;
+  --color-paper: #f4efe4;
+  --color-cream: #ece4d2;
+  --color-steel: #3d4b52;
+  --color-brick: #a3312a;
+  --color-brick-light: #c14a3f;
+  --color-brass: #c19a4b;
+  --color-brass-light: #d9bd7c;
+
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
+  --font-sans: "Work Sans", "Inter", system-ui, sans-serif;
+
+  --animate-fade-up: fade-up 0.8s ease-out forwards;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background-color: var(--color-brick);
+  color: var(--color-paper);
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+}
+
+.link-underline {
+  position: relative;
+  display: inline-block;
+}
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0%;
+  height: 2px;
+  background-color: currentColor;
+  transition: width 0.35s ease;
+}
+.link-underline:hover::after {
+  width: 100%;
+}
+
+.reveal {
+  opacity: 0;
+}
+.reveal.is-visible {
+  animation: var(--animate-fade-up);
+}
