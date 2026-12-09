@@ -20,7 +20,7 @@ export function SectionHeading({
       {eyebrow && (
         <span
           className={`text-xs font-semibold uppercase tracking-[0.25em] ${
-            light ? "text-brass-light" : "text-brick"
+            light ? "text-pine-light" : "text-pine"
           }`}
         >
           {eyebrow}

@@ -6,7 +6,7 @@ const base =
   "inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[0.78rem] font-semibold uppercase tracking-[0.14em] transition-all duration-300 ease-out";
 
 const variants: Record<Variant, string> = {
-  primary: "bg-brick text-paper hover:bg-brick-light hover:-translate-y-0.5",
+  primary: "bg-pine text-paper hover:bg-pine-light hover:-translate-y-0.5",
   secondary:
     "bg-transparent text-paper border border-paper/50 hover:border-paper hover:bg-paper/10",
   ghost:

@@ -19,7 +19,7 @@ export function Reviews() {
           {reviewThemes.map((theme) => (
             <span
               key={theme.label}
-              className="border border-brass/40 px-5 py-2.5 text-sm font-medium uppercase tracking-[0.06em] text-brass-light"
+              className="border border-pine-light/40 px-5 py-2.5 text-sm font-medium uppercase tracking-[0.06em] text-pine-light"
             >
               {theme.label}
             </span>

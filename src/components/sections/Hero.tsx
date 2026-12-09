@@ -17,7 +17,7 @@ export function Hero() {
       </div>
 
       <Container className="relative z-10 pt-28 pb-20">
-        <span className="text-xs font-semibold uppercase tracking-[0.3em] text-brass-light">
+        <span className="text-xs font-semibold uppercase tracking-[0.3em] text-pine-light">
           {business.neighbourhood} · Walk-ins Welcome
         </span>
         <h1 className="font-display mt-5 max-w-3xl text-5xl uppercase leading-[1.05] text-paper md:text-7xl">

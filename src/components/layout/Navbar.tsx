@@ -82,7 +82,7 @@ function MobileMenu({ scrolled }: { scrolled: boolean }) {
           </ul>
           <a
             href={business.phoneHref}
-            className="mt-6 block text-center bg-brick px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-paper"
+            className="mt-6 block text-center bg-pine px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-paper"
           >
             Call to Book
           </a>
