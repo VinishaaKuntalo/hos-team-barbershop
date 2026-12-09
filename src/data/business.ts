@@ -30,6 +30,7 @@ export const businessHours = {
 
 export const navLinks = [
   { href: "#services", label: "Services" },
+  { href: "#book", label: "Book" },
   { href: "#reviews", label: "Reviews" },
   { href: "#about", label: "About" },
   { href: "#visit", label: "Visit" },

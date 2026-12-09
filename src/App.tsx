@@ -1,6 +1,7 @@
 import { Footer } from "./components/layout/Footer";
 import { Navbar } from "./components/layout/Navbar";
 import { About } from "./components/sections/About";
+import { Booking } from "./components/sections/Booking";
 import { Hero } from "./components/sections/Hero";
 import { Reviews } from "./components/sections/Reviews";
 import { Services } from "./components/sections/Services";
@@ -12,6 +13,7 @@ function App() {
       <Navbar />
       <Hero />
       <Services />
+      <Booking />
       <Reviews />
       <About />
       <Visit />
